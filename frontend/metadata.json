@@ -1,0 +1,8 @@
+{
+  "name": "AQUA INTEL AI",
+  "description": "Interactive React agency landing page featuring a mouse-scrubbing video background and responsive navigation with smooth motion animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
